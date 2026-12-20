@@ -4,7 +4,7 @@
 # runs as the non-root `node` user. No native modules: SQLite is Node's built-in
 # `node:sqlite`, so the alpine base needs no compiler.
 # Pinned by digest (R4-9); bump deliberately, see docs/development/release.md.
-FROM node:24-alpine@sha256:ebfe2f90462722a7a4de65e91990e97fe0d401c70e0e762c5b53302f905ec1c1 AS base
+FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS base
 ENV CI=true
 WORKDIR /app
 
